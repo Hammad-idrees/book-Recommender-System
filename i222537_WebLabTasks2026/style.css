@@ -1,0 +1,95 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* INDEX PAGE NAVIGATION STYLING */
+
+body {
+  background-color: #f4f6f8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.main-title {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.nav-container {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-btn {
+  text-decoration: none;
+  padding: 15px 25px;
+  background-color: #007bff;
+  color: white;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-btn:hover {
+  background-color: #0056b3;
+  transform: translateY(-3px);
+}
+
+/* TASK 1: PROFILE CARD STYLING  */
+
+.card {
+  background-color: white;
+  width: 300px;
+  padding: 25px;
+  margin: 20px;
+  border-radius: 10px;
+  text-align: center;
+
+
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.card h4 {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.role {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+  padding: 0 10px;
+}
+
+/* Button Styling */
+.card-btn {
+  padding: 10px 20px;
+  border: none;
+  background-color: #28a745;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.card-btn:hover {
+  background-color: #1e7e34;
+  transform: scale(1.05);
+}

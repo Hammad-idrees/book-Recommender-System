@@ -1,0 +1,46 @@
+/* ============================= */
+/* TASK 4: CSS POSITIONING       */
+/* ============================= */
+
+.sticky-nav {
+  position: sticky;
+  top: 0;
+  background-color: #212529;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+}
+
+.relative-container {
+  position: relative;
+  width: 80%;
+  margin: 40px auto;
+  height: 200px;
+  background-color: #dee2e6;
+  padding: 20px;
+}
+
+.absolute-box {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+}
+
+.fixed-box {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #28a745;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 5px;
+}
+
+.scroll-space {
+  height: 1000px;
+}

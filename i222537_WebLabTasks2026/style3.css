@@ -1,0 +1,50 @@
+/* ============================= */
+/* TASK 3: FLEXBOX LAYOUT        */
+/* ============================= */
+
+/* Navigation Bar */
+.flex-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #007bff;
+}
+
+.flex-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.flex-nav a:hover {
+  color: #ffd700;
+}
+
+/* Content Cards */
+.flex-content {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.flex-card {
+  background-color: white;
+  width: 200px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.flex-card:hover {
+  background-color: #f1f1f1;
+  transform: translateY(-5px);
+}

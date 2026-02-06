@@ -1,0 +1,39 @@
+/* ============================= */
+/* TASK 5: CSS FLOATS            */
+/* ============================= */
+
+.float-container {
+  width: 90%;
+  margin: 40px auto;
+}
+
+.left-section {
+  float: left;
+  width: 60%;
+  background-color: #f8f9fa;
+  padding: 20px;
+}
+
+.right-section {
+  float: right;
+  width: 40%;
+  background-color: #ced4da;
+  padding: 20px;
+}
+
+.float-card {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.float-card img {
+  width: 80px;
+}
+
+.clear {
+  clear: both;
+}
